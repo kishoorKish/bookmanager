@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title> Website demo New </title>
+
+  <style>
+    header {
+      padding: 10px;
+      display: flex;
+      align-items: stretch;
+      margin-left: 10px;
+      height: 50px;
+    }
+
+    html,
+    body {
+      height: 100%;
+      margin: 0;
+    }
+
+    .leftMenu {
+      width: 15%;
+      padding-left: 20px;
+      box-shadow: 1px 0 2px gray;
+      border-left: none;
+      height: 100vh;
+  overflow-y: auto;
+
+    }
+
+    .leftMenu hr {
+      margin-left: -20px;
+      border: none;
+      height: 1px;
+      background-color: rgba(0, 0, 0, 0.2);
+    }
+
+    .leftMenu nav {
+      display: flex;
+      align-items: center;
+      padding: 9px;
+      cursor: pointer;
+      width: 83%;
+      height: 3%;
+      font-size: medium;
+      margin-bottom: 5px;
+    }
+
+    .rightSection {
+      flex: 1;
+      width: 85%;
+      background-color: rgba(220, 220, 220, 0.584);
+      min-height: 100vh;
+      height: auto;        
+    }
+
+    #homePage>div {
+      display: block;
+      background-color: white;
+      width: 70%;
+      height: 105px;
+      margin-left: 200px;
+      margin-right: 200px;
+      margin-bottom: 15px;
+      padding: 15px;
+      border-radius: 10px;
+      line-height: 20px;
+    }
+
+    .total {
+      display: flex;
+      width: 100%;
+      min-height: 100vh;
+    }
+
+    button {
+      width: 170px;
+      margin-bottom: 15px;
+      text-align: center;
+      background-color: rgb(16, 16, 231);
+      color: white;
+      width: 90px;
+      height: 30px;
+      border-radius: 7px;
+    }
+
+    .active {
+      background-color: rgb(16, 16, 231);
+      color: white;
+      border-radius: 5px;
+      padding: 5px;
+    }
+
+    #genrePage>div,
+    #ratingPage>div,
+    #authorPage>div,
+    #publisherPage>div {
+      background-color: white;
+      width: 70%;
+      height: 550px;
+      margin-left: 200px;
+      margin-right: 200px;
+      margin-bottom: 20px;
+      margin-top: 20px;
+      border-radius: 10px;
+      padding: 15px;
+    }
+
+    #createPage>div {
+      background-color: white;
+      width: 70%;
+      min-height: 600px;
+      height: auto;
+      margin-left: 200px;
+      margin-right: 200px;
+      margin-bottom: 20px;
+      margin-top: 20px;
+      border-radius: 10px;
+      padding: 15px;
+    }
+
+    .commonStyle {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 18px;
+    }
+
+    .commonInput {
+      width: 88%;
+      height: 25px;
+      border-radius: 7px;
+    }
+
+    .commonIcon {
+      width: 30px;
+      height: 30px;
+    }
+
+    #homeGenreContent b,
+    #homeRatingContent b,
+    #homeAuthorContent b,
+    #homePublisherContent b {
+      display: block;
+      margin-bottom: -13px;
+      font-size: 19px;
+    }
+
+    .navIcon {
+      width: 30px;
+      height: 30px;
+      margin-right: 15px;
+    }
+
+    .leftMenu header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-left: 0%;
+    }
+
+    .listItem {
+      background-color: rgba(220, 220, 220, 0.584);
+      color: black;
+      padding: 5px;
+      margin-bottom: 5px;
+      border-radius: 5px;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .commonBookinput {
+      width: 100%;
+      height: 25px;
+      border-radius: 7px;
+    }
+
+    input,
+    select {
+      width: 100%;
+      height: 25px;
+      border-radius: 7px;
+      box-sizing: border-box;
+      border: 1px solid black;
+      padding-left: 8px;
+      background-color: rgba(220, 220, 220, 0.584);
+      color: black;
+    }
+
+    textarea {
+      width: 100%;
+      height: 70px;
+      border-radius: 7px;
+      padding-left: 8px;
+      box-sizing: border-box;
+      border: 1px solid black;
+      resize: none;
+    }
+
+    span {
+      color: rgb(67, 83, 101);
+    }
+
+    .smallText {
+      font-size: 14px;
+      color: rgb(67, 83, 101);
+      display: block;
+      margin-top: 3px;
+      font-weight: normal;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="total">
+    <div class="leftMenu">
+      <header> <img src="images/bookmanager.png" style="width:30px; height:30px;">
+        <div style="line-height: 3px;">
+          <div>
+            <p><b>Book Manager</b></p>
+          </div>
+          <div>
+            <p style="font-size:12px;">Metadata System</p>
+          </div>
+        </div>
+      </header>
+      <div>
+        <hr>
+      </div>
+
+      <nav id="homeNav" class="active">
+        <img src="images/home.png" class="navIcon">Home
+      </nav> <br>
+      <nav id="genreNav">
+        <img src="images/tagicon.png" class="navIcon">Genres
+      </nav> <br>
+      <nav id="ratingNav">
+        <img src="images/star.png" class="navIcon">Ratings
+      </nav> <br>
+      <nav id="authorNav">
+        <img src="images/people.jpg" class="navIcon">Authors
+      </nav> <br>
+      <nav id="publisherNav">
+        <img src="images/building.jpg" class="navIcon">Publishers
+      </nav> <br>
+      <nav id="createNav">
+        <img src="images/createbook.jpeg" class="navIcon">Create Book
+      </nav>
+    </div> <!--left menu closure-->
+
+    <div class="rightSection">
+      <div id="homePage">
+        <div
+          style="margin-top: 30px; padding:15px; height:70px; background: linear-gradient(to right, #0000ff 1%, #cc66ff 80%); ;color: white; line-height: 5px;">
+          <h2>Book Metadata Manager</h2> Organize your book catalog with comprehensive metadata management
+        </div>
+        <div id="homeGenreContent"> <img src="images/tagicon.png" class="commonIcon"><br> <b> Manage Genres </b> <br>
+          <span>
+            Create
+            and organize book genres </span>
+          <div id="genreCountMessage"></div>
+         </div>
+        <div id="homeRatingContent"> <img src="images/star.png" class="commonIcon"> <br> <b>Content Ratings</b>
+          <br><span>
+            Define
+            age-appropriate content ratings </span>
+          <div id="ratingCountMessage"></div></div>
+        <div id="homeAuthorContent"> <img src="images/people.jpg" class="commonIcon"><br><b>Manage Authors</b>
+          <br><span> Add
+            and
+            organize author information</span>
+          <div id="authorCountMessage"></div></div>
+        <div id="homePublisherContent"> <img src="images/building.jpg" class="commonIcon"><br><b>Manage
+            Publishers</b><br><span>Track
+            publishing houses and imprints</span>
+          <div id="publisherCountMessage"></div></div>
+      </div>
+
+      <div id="genrePage" style="display:none;">
+        <div class="insideGenre">
+          <div class="commonStyle">
+            <img src="images/tagicon.png" class="commonIcon"> <b>Genres</b> <br> <br>
+          </div><br>
+          <input type="text" class="commonInput" placeholder="Add new genres" id="genreInput"
+            style="background-color:white;">
+          <button id="addGenreButton"> + Add</button>
+          <div id="genreList" style="margin-top: 15px;"></div>
+        </div>
+      </div>
+
+      <div id="ratingPage" style="display:none;">
+        <div class="insideRating">
+          <div class="commonStyle">
+            <img src="images/star.png" class="commonIcon"> <b>Content Ratings</b> <br> <br>
+          </div><br>
+          <input type="text" class="commonInput" placeholder="Add new content ratings" id="ratingInput"
+            style="background-color:white;">
+          <button id="addRatingButton"> + Add</button>
+          <div id="ratingList" style="margin-top: 15px;"></div>
+        </div>
+      </div>
+
+      <div id="authorPage" style="display:none;">
+        <div class="insideAuthor">
+          <div class="commonStyle">
+            <img src="images/people.jpg" class="commonIcon"> <b>Authors</b> <br> <br>
+          </div><br>
+          <input type="text" class="commonInput" placeholder="Add new authors" id="authorInput"
+            style="background-color:white;">
+          <button id="addAuthorButton">+ Add</button>
+          <div id="authorList" style="margin-top: 15px;"></div>
+        </div>
+      </div>
+
+      <div id="publisherPage" style="display:none;">
+        <div class="insidePublisher">
+          <div class="commonStyle">
+            <img src="images/building.jpg" class="commonIcon"> <b>Publishers</b> <br> <br>
+          </div><br>
+          <input type="text" class="commonInput" placeholder="Add new publishers" id="publisherInput"
+            style="background-color:white;">
+          <button id="addPublisherButton"> + Add</button>
+          <div id="publisherList" style="margin-top: 15px;"></div>
+        </div>
+      </div>
+
+      <div id="createPage" style="display:none;">
+        <div class="insideCreate">
+          <div style="display: flex; align-items: center; gap:10px; font-size: 18px;">
+            <img src="images/createbook.jpeg" class="commonIcon"> <b>Create New Book</b> <br> <br>
+          </div><br>
+          <label>Book Title*</label> <br>
+          <input type="text" id="bookTitle" class="commonBookinput" placeholder="Enter book title" required
+            style="background-color:white;"> <br><br>
+          <label> Author*</label> <br>
+          <select id="authorDropdown" class="commonBookinput" required>
+            <option value="" selected disabled> Select an author </option>
+          </select> <br> <br>
+          <label> Genre*</label> <br>
+          <select select id="genreDropdown" class="commonBookinput" required>
+            <option value="" selected disabled> Select a genre </option>
+          </select> <br> <br>
+          <label> Content Rating</label> <br>
+          <select select id="ratingDropdown" class="commonBookinput">
+            <option value="" selected disabled> Select a rating</option>
+          </select> <br> <br>
+          <label> Publisher</label> <br>
+          <select select id="publisherDropdown" class="commonBookinput">
+            <option value="" selected disabled> Select a publisher </option>
+          </select> <br> <br>
+          <label>Publication Year</label> <br>
+          <input type="text" id="bookYear" class="commonBookinput" placeholder="2024" style="background-color: white;">
+          <br><br>
+          <label> Description</label> <br>
+          <textarea id="bookDesc" placeholder="Enter book description"></textarea> <br><br>
+          <button id="saveBookButton"
+            style="width:100%; display:flex; align-items:center; justify-content:center; gap:10px; padding:5px;"> <img
+              src="images/saveicon.jpg" style="width:30px; height:25px;"> Save Book </button> <hr>
+
+              <h3>Saved Books</h3>
+
+              <table id="savedBooksTable" border="1" style="width:100%; border-collapse: collapse; table-layout: fixed;">
+  <thead>
+    <tr>
+      <th>Title</th>
+      <th>Author</th>
+      <th>Genre</th>
+      <th>Rating</th>
+      <th>Publisher</th>
+      <th>Year</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+   <tbody id="savedBooksBody">
+  </tbody>
+</table>
+        </div>
+      </div>
+
+    </div> <!--rightsection closure-->
+  </div> <!--total closure-->
+
+
+  <script src="script/BaseManager.js"></script>
+  <script src="script/genreScript.js"></script>
+  <script src="script/homepageScript.js"></script>
+  <script src="script/ratingScript.js"></script>
+  <script src="script/authorScript.js"></script>
+  <script src="script/publisherScript.js"></script>
+  <script src="script/savebookScript.js"></script>
+  <script src="script/init.js"></script>
+
+
+
+</body>
+
+</html>
